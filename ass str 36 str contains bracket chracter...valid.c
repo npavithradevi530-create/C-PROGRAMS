@@ -1,0 +1,44 @@
+#include<stdio.h>
+#include<string.h>
+int main()
+{
+	char a[100],b[100],c[100];
+	int i=0,x=0,y=0,z=0,k=0;
+	gets(a);
+	while(a[i]!='\0')
+	{
+		if(a[i]=='[')
+		{
+			x++;
+		}
+		if(a[i]==']')
+		{
+			x--;
+		}
+		if(a[i]=='{')
+		{
+			y++;
+		}
+		if(a[i]=='}')
+		{
+			y--;
+		}
+		if(a[i]=='(')
+		{
+			k++;
+		}
+		if(a[i]==')')
+		{
+			k--;
+		}
+		i++;
+	}
+	if((x==0)&&(y==0)&&(k==0))
+	{
+		printf("balanced");
+	}
+	else
+	{
+		printf("not");
+	}
+}
